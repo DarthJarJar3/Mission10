@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "Mish10_API.Controllers.BowlersController",
+    "Method": "GetBowlers",
+    "RelativePath": "api/Bowlers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
